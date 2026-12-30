@@ -82,5 +82,9 @@ Telegram Prompt ("Email rahim@gmail.com about tomorrow's leave")
 
 ## Author
 
+## Author
+
 **Shah Enam Ahmed**  
-GitHub: [@shahenam7](https://github.com/shahenam7)
+GitHub: [@shahenam7](https://github.com/shahenam7)  
+LinkedIn: [Shah Enam Ahmed](https://www.linkedin.com/in/shahenam7)
+
