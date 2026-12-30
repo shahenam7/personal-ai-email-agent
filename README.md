@@ -80,7 +80,6 @@ Telegram Prompt ("Email rahim@gmail.com about tomorrow's leave")
 
 ---
 
-## Author
 
 ## Author
 
